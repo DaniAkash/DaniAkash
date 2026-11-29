@@ -125,6 +125,8 @@ const project = defineCollection({
     items: z.array(
       z.object({
         name: z.string(),
+        /** Keeps an app's /app/ URL when its name changes. */
+        slug: z.string().optional(),
         description: z.string().optional(),
         status: z.enum(["active", "oss", "previous"]).optional(),
         tech: z.array(z.string()).optional(),
@@ -148,6 +150,13 @@ const project = defineCollection({
         /** Still being built; marked with an in-progress dot. */
         wip: z.boolean().optional(),
         link: z
+          .object({
+            href: z.string(),
+            label: z.string(),
+          })
+          .optional(),
+        /** Store listing, shown next to the main link. */
+        store: z
           .object({
             href: z.string(),
             label: z.string(),

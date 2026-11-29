@@ -115,7 +115,7 @@ const isExternal = (href: string) => href.startsWith("http");
               ]}
             >
               {group.projects.map((item) => {
-                const href = item.icon ? appHref(item.name) : item.link?.href;
+                const href = item.icon ? appHref(item) : item.link?.href;
                 const Tag = href ? "a" : "div";
                 const linkProps = href
                   ? {

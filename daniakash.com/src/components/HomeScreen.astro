@@ -61,7 +61,7 @@ const toApp = (p: (typeof projects)[number]): FolderApp | undefined =>
   p.icon
     ? {
         name: p.name,
-        href: appHref(p.name),
+        href: appHref(p),
         description: p.description,
         art: p.icon as AppIconArt,
         wip: p.wip,
@@ -85,7 +85,7 @@ const homeSlots: Record<string, string> = {
   "Agent Terminal": "lg:col-start-2 lg:row-start-4",
   herbie: "lg:col-start-3 lg:row-start-4",
   aalai: "lg:col-start-4 lg:row-start-4",
-  "Screen Time Overlay": "lg:col-start-5 lg:row-start-4",
+  "Screentime Overlay": "lg:col-start-5 lg:row-start-4",
   stylecn: "lg:col-start-1 lg:row-start-5",
   Pickyourtrail: "lg:col-start-2 lg:row-start-5",
   "Google Rust Style Guide": "lg:col-start-3 lg:row-start-5",

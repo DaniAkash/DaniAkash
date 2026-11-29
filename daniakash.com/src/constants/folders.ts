@@ -4,7 +4,7 @@ export const pinnedApps = [
   "Agent Terminal",
   "herbie",
   "aalai",
-  "Screen Time Overlay",
+  "Screentime Overlay",
   "stylecn",
   "Pickyourtrail",
   "Google Rust Style Guide",

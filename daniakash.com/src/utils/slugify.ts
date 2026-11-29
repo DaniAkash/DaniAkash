@@ -6,4 +6,8 @@ export const slugify = (value: string) =>
     .replace(/[^a-z0-9]+/g, "-")
     .replace(/^-+|-+$/g, "");
 
-export const appHref = (name: string) => `/app/${slugify(name)}/`;
+export const appSlug = (app: { name: string; slug?: string | undefined }) =>
+  app.slug ?? slugify(app.name);
+
+export const appHref = (app: { name: string; slug?: string | undefined }) =>
+  `/app/${appSlug(app)}/`;
