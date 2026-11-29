@@ -19,7 +19,7 @@ OWN-WORLD: a calm wallpaper ground (pale lavender light, deep ink dark), real ap
 
 STORY: in one viewport the visitor meets Dani in the hello widget, sees BrowserOS in the now widget, and scans a whole screen of his tools; tapping any icon opens its page or repo, and the dock takes them to writing, talks and about.
 
-FIRST VIEWPORT: status bar with dani_akash_ and the theme toggle; a 8-column icon grid: hello widget (3x2) with avatar, name, role and bio; app icons for BrowserOS, aalai, Agent Terminal, herbie, Screen Time Overlay; speaking photo widget (2x2); stars and talks widgets; a now-building widget; AI Tools and Open Source folders; the dock pinned at the bottom with Blog, Newsletter, Speaking, About, Uses, Now.
+FIRST VIEWPORT: status bar with dani_akash_ and the theme toggle; a 8-column icon grid: hello widget (3x2) with avatar, name, role and bio; app icons for BrowserOS, aalai, Agent Terminal, herbie, Screentime Overlay; speaking photo widget (2x2); stars and talks widgets; a now-building widget; AI Tools and Open Source folders; the dock pinned at the bottom with Blog, Newsletter, Speaking, About, Uses, Now.
 
 FORM: Home Screen, Impeccable's pick in the third hand of a fresh roll, chosen by Dani. seed:4fa3043e7059bef3
 

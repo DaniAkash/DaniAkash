@@ -80,14 +80,19 @@
     "language": "TypeScript"
   },
   {
-    "name": "Screen Time Overlay",
-    "description": "Android overlay that shows a live screen-on timer and per-app timer to build phone-usage self-awareness.",
+    "name": "Screentime Overlay",
+    "slug": "screen-time-overlay",
+    "description": "Android app that fills your screen with water the longer you stay in apps like Instagram and TikTok. Put the phone down and it drains.",
     "status": "active",
     "tech": ["Kotlin", "Android"],
     "stack": ["kotlin", "jetpack-compose", "android"],
     "link": {
       "href": "https://screentimeoverlay.com/",
       "label": "Visit site"
+    },
+    "store": {
+      "href": "https://play.google.com/store/apps/details?id=com.daniakash.screentimeoverlay",
+      "label": "Get it on Google Play"
     },
     "category": "app",
     "icon": { "kind": "bleed", "src": "/apps/screen-time-overlay.svg" },
