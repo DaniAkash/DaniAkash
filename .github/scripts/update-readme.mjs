@@ -257,7 +257,7 @@ const renderStats = async (now) => {
 
   return [
     "| | Last 12 months | All time |",
-    "|:---|---:|---:|",
+    "|:---|:---|:---|",
     row("Commits", counts.commits),
     row("Pull requests", counts.prs),
     row("Issues", counts.issues),

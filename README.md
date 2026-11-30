@@ -1,5 +1,3 @@
-<div align="center">
-
 # Dani Akash
 
 **AI Engineer · Builder · Speaker**
@@ -10,13 +8,9 @@ Founding Engineer at [BrowserOS](https://github.com/browseros-ai) · Chennai, In
 
 [daniakash.com](https://daniakash.com) · [Projects](https://daniakash.com/projects/) · [Talks](https://daniakash.com/speaking/) · [Blog](https://daniakash.com/posts/) · [Resume](https://daniakash.com/resume/)
 
-<br>
-
 | **24.6K+** | **29** | **10+** | **10+** |
-|:---:|:---:|:---:|:---:|
+|:---|:---|:---|:---|
 | GitHub stars | talks since 2017 | years shipping | libraries published |
-
-</div>
 
 ## Apps
 
@@ -68,9 +62,9 @@ Founding Engineer at [BrowserOS](https://github.com/browseros-ai) · Chennai, In
 
 <!-- stats:start -->
 | | Last 12 months | All time |
-|:---|---:|---:|
+|:---|:---|:---|
 | Commits | **2,786** | 5,468 |
-| Pull requests | **1,047** | 1,174 |
+| Pull requests | **1,048** | 1,175 |
 | Issues | **74** | 125 |
 
 **Lines changed in merged PRs, last 12 months** &nbsp; ![+1.13M](https://img.shields.io/badge/%2B1.13M-added-2da44e?style=flat-square) ![-243K](https://img.shields.io/badge/--243K-removed-cf222e?style=flat-square)
