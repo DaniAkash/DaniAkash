@@ -11,6 +11,8 @@ const EVENTS = new URL(
 );
 const TIME_ZONE = "Asia/Kolkata";
 const DAY_MS = 24 * 60 * 60 * 1000;
+const MAX_REPOS = 100;
+const SEARCH_LIMIT = 1000;
 
 const token = process.env.GITHUB_TOKEN;
 if (!token) throw new Error("GITHUB_TOKEN is required");
@@ -133,9 +135,14 @@ const publicCommitsByRepo = async (from, to) => {
     from: from.toISOString(),
     to: to.toISOString(),
   });
-  return data.user.contributionsCollection.commitContributionsByRepository.filter(
-    (entry) => !entry.repository.isPrivate,
-  );
+  const entries =
+    data.user.contributionsCollection.commitContributionsByRepository;
+  if (entries.length >= MAX_REPOS) {
+    throw new Error(
+      `Commit contributions hit the ${MAX_REPOS}-repo cap between ${from.toISOString()} and ${to.toISOString()}`,
+    );
+  }
+  return entries.filter((entry) => !entry.repository.isPrivate);
 };
 
 const sumCommits = (entries) =>
@@ -149,31 +156,58 @@ const searchCount = async (query) => {
   return data.search.issueCount;
 };
 
-const mergedPrLines = async (since) => {
+const isoDay = (date) => date.toISOString().slice(0, 10);
+
+// Search stops paging at 1,000 results, so the year is summed in smaller merge-date windows.
+const mergeWindows = (from, to, parts = 12) => {
+  const span = Math.ceil((to - from) / DAY_MS / parts);
+  const windows = [];
+  for (
+    let start = from;
+    start <= to;
+    start = new Date(start.getTime() + span * DAY_MS)
+  ) {
+    const end = new Date(
+      Math.min(start.getTime() + (span - 1) * DAY_MS, to.getTime()),
+    );
+    windows.push(`${isoDay(start)}..${isoDay(end)}`);
+  }
+  return windows;
+};
+
+const mergedPrLines = async (from, to) => {
   let additions = 0;
   let deletions = 0;
-  let after = null;
-  do {
-    const data = await graphql(
-      `query($q: String!, $after: String) {
-        search(type: ISSUE, query: $q, first: 100, after: $after) {
-          pageInfo { hasNextPage endCursor }
-          nodes { ... on PullRequest { additions deletions } }
-        }
-      }`,
-      {
-        q: `author:${USER} is:pr is:public is:merged created:>=${since}`,
-        after,
-      },
-    );
-    for (const pr of data.search.nodes) {
-      additions += pr.additions;
-      deletions += pr.deletions;
-    }
-    after = data.search.pageInfo.hasNextPage
-      ? data.search.pageInfo.endCursor
-      : null;
-  } while (after);
+  for (const window of mergeWindows(from, to)) {
+    let after = null;
+    do {
+      const data = await graphql(
+        `query($q: String!, $after: String) {
+          search(type: ISSUE, query: $q, first: 100, after: $after) {
+            issueCount
+            pageInfo { hasNextPage endCursor }
+            nodes { ... on PullRequest { additions deletions } }
+          }
+        }`,
+        {
+          q: `author:${USER} is:pr is:public is:merged merged:${window}`,
+          after,
+        },
+      );
+      if (data.search.issueCount > SEARCH_LIMIT) {
+        throw new Error(
+          `Merged PR search for ${window} returned more than ${SEARCH_LIMIT} results`,
+        );
+      }
+      for (const pr of data.search.nodes) {
+        additions += pr.additions;
+        deletions += pr.deletions;
+      }
+      after = data.search.pageInfo.hasNextPage
+        ? data.search.pageInfo.endCursor
+        : null;
+    } while (after);
+  }
   return { additions, deletions };
 };
 
@@ -218,7 +252,7 @@ const renderStats = async (now) => {
       await searchCount(`author:${USER} is:issue is:public`),
     ],
   };
-  const lines = await mergedPrLines(since);
+  const lines = await mergedPrLines(yearAgo, now);
 
   const languages = new Map();
   for (const entry of recentRepos) {
