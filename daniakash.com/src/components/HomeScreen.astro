@@ -82,13 +82,15 @@ const inCategory = (category: string) =>
 /** Slots inside the Apps card, five icons to a row: rows 5 and 6 up to lg, rows 4 and 5 from lg. */
 const homeSlots: Record<string, string> = {
   BrowserOS: "sm:col-start-1 sm:row-start-5 lg:col-start-1 lg:row-start-4",
-  "Agent Terminal": "sm:col-start-3 sm:row-start-5 lg:col-start-2 lg:row-start-4",
+  "Agent Terminal":
+    "sm:col-start-3 sm:row-start-5 lg:col-start-2 lg:row-start-4",
   herbie: "sm:col-start-5 sm:row-start-5 lg:col-start-3 lg:row-start-4",
   aalai: "sm:col-start-7 sm:row-start-5 lg:col-start-4 lg:row-start-4",
-  "Screentime Overlay": "sm:col-start-9 sm:row-start-5 lg:col-start-5 lg:row-start-4",
+  "Screentime Overlay":
+    "sm:col-start-9 sm:row-start-5 lg:col-start-5 lg:row-start-4",
   stylecn: "sm:col-start-1 sm:row-start-6 lg:col-start-1 lg:row-start-5",
   Pickyourtrail: "sm:col-start-3 sm:row-start-6 lg:col-start-2 lg:row-start-5",
-  "Google Rust Style Guide": "sm:col-start-5 sm:row-start-6 lg:col-start-3 lg:row-start-5",
+  PlainTube: "sm:col-start-5 sm:row-start-6 lg:col-start-3 lg:row-start-5",
   Sidequest: "sm:col-start-7 sm:row-start-6 lg:col-start-4 lg:row-start-5",
 };
 
@@ -98,7 +100,8 @@ const homeApps = pinnedApps.map((name) => ({
 }));
 
 const folderSlots: Record<string, string> = {
-  "folder-earlier": "sm:col-start-9 sm:row-start-6 lg:col-start-5 lg:row-start-5",
+  "folder-earlier":
+    "sm:col-start-9 sm:row-start-6 lg:col-start-5 lg:row-start-5",
 };
 
 const folders = folderList.map((folder) => ({
