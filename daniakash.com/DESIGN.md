@@ -166,12 +166,12 @@ components:
     padding: "{spacing.sheet-pad-md}"
   app-icon-home:
     rounded: "{rounded.icon}"
-    size: "88px"
+    size: "64px"
   folder-tile:
     backgroundColor: "{colors.folder}"
     rounded: "{rounded.icon}"
-    size: "88px"
-    padding: "13px"
+    size: "64px"
+    padding: "9px"
   folder-panel:
     backgroundColor: "{colors.card}"
     textColor: "{colors.foreground}"
@@ -354,11 +354,14 @@ The ramp is registered as Tailwind theme sizes and with tailwind-merge (`src/uti
 
 **Container.** Status bar, main and footer share one column: max 1200px, 16px side gutter, 32px from md (768px). The footer adds 112px (128px from md) of bottom padding so the fixed dock never covers content.
 
-**The home screen grid.** A dense-flow CSS grid of fixed-height rows:
-- **Base (under 640px):** 4 columns, rows of 6.75rem (108px), 8px column gap and 12px row gap. The hello widget spans 4x2, app icons and folders take one cell each, photo and stat widgets take 2 columns, writing and connect span the full width.
-- **sm (640px):** 6 columns; hello and the speaking photo sit side by side at 3x2.
-- **md (768px):** gaps grow to 16px both ways; still 6 columns.
-- **lg (1024px):** 8 columns, rows of 7.5rem (120px), and explicit placement takes over: hello widget at columns 1 to 3 over rows 1 and 2, six app icons in a 3x2 block at columns 4 to 6, the speaking photo at columns 7 and 8; row 3 holds the Google Rust Style Guide icon, the AI Tools, Open Source and Earlier Work folders, the blue all-work widget (3 wide) and the yellow GitHub stars widget; rows 4 and 5 hold the pink talks counter over the hike photo, the cosplay photo (2x2) and Latest writing (4x2). More posts, Work, Speaking, a market photo, Connect (full width) and the green newsletter tile (full width) follow.
+**The home screen grid.** Three arrangements of the same widgets. Every one of them leads with the hello widget and "Everything I've built".
+- **Base (under 640px):** 4 columns, rows of at least 6.75rem (108px), 16px gaps. Widgets only: app icons and folders are hidden.
+- **sm (640px):** 10 columns, rows of 7.5rem (120px), explicit placement. Hello and the blue all-work widget side by side (5x2 each), then the stars and talks widgets (5 wide each), then the full-width Apps card, then Latest writing, then the speaking, cosplay and hike photos in one row.
+- **lg (1024px):** 8 columns, same row height. Hello (3x2), all-work (3x2) and the stars over talks widgets (2 wide) lead; the Apps card (5 wide) sits next to Latest writing (3 wide); the photos follow.
+
+**The Apps card.** From sm, the pinned icons and the Earlier Work folder sit on one card under an "Apps" heading, in two rows of five, with 64px icons. No home icon sits outside it.
+
+More posts, Work, Speaking, a market photo, Connect (full width) and the green newsletter tile (full width) follow the grid at every width.
 
 Icons and folders sit at the top of their cell with 4px top padding and a label beneath; the cell height leaves room for two-line names.
 
@@ -396,7 +399,7 @@ The form language is the phone's: squircles for apps, big soft rectangles for wi
 ## Components
 
 ### App Icon
-The signature primitive (`AppIcon.astro`). Four canvas sizes: 28px (folder preview), 56px (dock and lists), 72px and 88px (home screen and Projects), each including the 9.6% margin. Five art kinds:
+The signature primitive (`AppIcon.astro`). Four canvas sizes: 28px (folder preview), 56px (dock and lists), 64px (home screen) and 72px (Projects), each including the 9.6% margin. Five art kinds:
 - **app**: the project's own icon file, already drawn on the macOS canvas with its margin, rendered as is. BrowserOS, aalai, Agent Terminal, herbie.
 - **bleed**: a full-bleed image cropped into the inset squircle (`object-fit: cover`). Screentime Overlay.
 - **mark**: a logo centred at 64% of the squircle on a light tint (or the card colour when no tint is given). stylecn on white, Google Rust Style Guide on a warm cream `#FFF6EE`.
@@ -408,14 +411,14 @@ The signature primitive (`AppIcon.astro`). Four canvas sizes: 28px (folder previ
 **Provenance.** App icons were downloaded from each project's own repository into `public/apps/`: BrowserOS, aalai, Agent Terminal, herbie, Screentime Overlay, stylecn and Google Rust Style Guide. Language and npm glyphs (`public/apps/lang/`: git, gnubash, javascript, npm, react, svelte, typescript) come from Simple Icons 16.19.0 under CC0. Full-colour tech logos for the all-work widget (`public/tech/`) come from svgl (svgl.app), light variants, downloaded 2026-11-07; they are the projects' own brand marks. The catalog (`src/content/project/projects.json`) records each project's icon kind, source, tint and ink, and sorts projects into four categories: `app` (home screen icons), `ai-tool` and `oss` (the AI Tools and Open Source folders) and `earlier` (the Earlier Work folder). Each catalog entry with an icon gets a story file at `src/content/apps/<slug>.mdx` (27 today); a file that holds only its MDX comment counts as empty and shows no story.
 
 ### Folder
-A translucent squircle (72px, 88px from md; 11px or 13px padding) previewing up to nine member icons at 28px in a 3x3 grid, with the folder name beneath. It lifts 2px on hover and presses to 0.9.
+A translucent squircle (64px, 9px padding) previewing up to nine member icons at 28px in a 3x3 grid, with the folder name beneath. It lifts 2px on hover and presses to 0.9.
 - **Open:** a native `popover` panel (card colour, widget radius, `min(92vw, 44rem)`, 20px or 28px padding) with an Archivo heading, a 40px round close button, and every member as a row: 48px icon, bold name, two-line caption description. Rows fill with the muted wash on hover, and each row opens that app's story dialog.
 - **Motion:** the panel grows out of the tile it was opened from. On click the tile's centre offset from the viewport centre is written to `--folder-dx` / `--folder-dy`; the panel starts at that offset at scale 0.2 and opacity 0, then translates and scales to centre over 0.5s and fades in over 0.3s on the expo curve, using `@starting-style` and discrete `display`/`overlay` transitions. The backdrop scrim fades to 35% over 0.4s. Escape and the close button reverse it.
 
 ### Widget
 The home screen's container (`Widget.astro`): 1.75rem radius, 16px padding (20px from md), clipped, no border. Tones:
 - **plain** (card): hello, stars, Latest writing, More from the blog, Work, Connect.
-- **blue** (live blue, on-blue text): the all-work widget and the Now page latest entry. All work is titled "Everything I've built" and shows the tech stack, not counts: twelve language, runtime and framework logos (TypeScript, Rust, Kotlin, Swift, Python, Bun, React, Expo, Tauri, Svelte, Astro, Hono) on white 22.5% squircles, 44px on tablets (two rows of six) and 26px in one row from lg; the whole tile opens Projects. On phones the logos are hidden and the title row sits centred in the tile, so it reads as one clear button. The home screen already shows app icons, so this tile shows the tools behind them. Neither the home screen nor Projects shows project or category counts.
+- **blue** (live blue, on-blue text): the all-work widget and the Now page latest entry. All work is titled "Everything I've built" and shows the tech stack, not counts: twelve language, runtime and framework logos (TypeScript, Rust, Kotlin, Swift, Python, Bun, React, Expo, Tauri, Svelte, Astro, Hono) on white 22.5% squircles, up to 44px, in two rows of six from sm; the whole tile opens Projects. On phones the logos are hidden and the title row sits centred in the tile, so it reads as one clear button. The home screen already shows app icons, so this tile shows the tools behind them. Neither the home screen nor Projects shows project or category counts.
 - **ink** (ink, on-ink text): speaking blurb, About and Projects closing widgets.
 - **yellow** (bento yellow, on-bright text): the GitHub stars widget.
 - **pink** (bento pink, on-bright text): the talks counter, with its caption at 75% opacity.
@@ -434,7 +437,7 @@ An app opened from the home screen (`src/pages/app/[slug].astro`, one route per 
 - **Behaviour:** Escape, the close button and the scrim close it. Closing returns with `history.back()` when the dialog was opened from another page on the site, and goes home otherwise. While open, the dock, status bar and footer are made inert so focus stays inside; focus starts on the close button.
 
 ### Dock
-Fixed 12px from the bottom (20px from md), centred, opaque dock colour, 6px padding (8px from md), the single lift shadow. It is persisted across navigations (`transition:persist`), so it never reloads or animates between pages, and its active dot is re-synced on every page load. The Home key (lilac tint, dark ink) leads, split from the sections by a hairline. Then Blog, Newsletter, Speaking, Projects, About, Uses, Now as section icons at 48px (56px from md). On phones only Home, Blog, Projects and About stay, followed (after a hairline) by an "All apps" key: a lilac squircle with a 3x3 dot glyph. Hover lifts 4px, press scales to 0.9, and a 4px foreground dot under an icon marks the current section (`aria-current="page"`). Labels are screen-reader only with a native title tooltip.
+Fixed 12px from the bottom (20px from md), centred, opaque dock colour, 6px padding (8px from md), the single lift shadow. It is persisted across navigations (`transition:persist`), so it never reloads or animates between pages, and its active dot is re-synced on every page load. The Home key (lilac tint, dark ink) leads, split from the sections by a hairline. Then Blog, Projects, About and Resume at 48px (56px from md), and from md, after a second hairline, Newsletter, Speaking, Uses and Now at 48px. Below md only Home and the first four stay, followed (after a hairline) by an "All apps" key: a lilac squircle with a 3x3 dot glyph. Hover lifts 4px, press scales to 0.9, and a 4px foreground dot under an icon marks the current section (`aria-current="page"`). From md every key shows its label, muted for the second group; below md labels are screen-reader only with a native title tooltip.
 
 ### App Library
 The phone dock's overflow (`#app-library`, a native `popover`, hidden from md). It sits 12px from each side just above the dock, on the dock surface with the widget radius, 16px padding and the dock lift. An Archivo title "App Library" and a 36px round close button head a 4-column grid of all eight sections (Resume included) as 56px section icons with caption names. It slides up 24px and scales from 0.96 with a fade (0.45s and 0.25s, expo ease) over a 30% scrim, and closes itself without animation before a navigation swaps the page.

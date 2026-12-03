@@ -32,15 +32,15 @@ const firstSecondary = sections.find((s) => !phoneSections.has(s.title))?.title;
             "relative",
             index === 0 && "border-border mr-0.5 border-r pr-2 md:mr-1 md:pr-2.5",
             index > 0 && !phoneSections.has(section.title) && "max-md:hidden",
-            index > 0 && (phoneSections.has(section.title) ? "lg:order-1" : "lg:order-2"),
-            section.title === firstSecondary && "lg:border-border lg:ml-0.5 lg:border-l lg:pl-2.5",
+            index > 0 && (phoneSections.has(section.title) ? "md:order-1" : "md:order-2"),
+            section.title === firstSecondary && "md:border-border md:ml-0.5 md:border-l md:pl-2.5",
           ]}
         >
           <a
             href={section.href}
             data-dock-link
             title={section.title}
-            class="group flex flex-col items-center rounded-2xl lg:w-16"
+            class="group flex flex-col items-center rounded-2xl md:w-16"
           >
             <AppIcon
               art={{
@@ -53,13 +53,13 @@ const firstSecondary = sections.find((s) => !phoneSections.has(s.title))?.title;
               size="sm"
               class:list={[
                 "size-12 group-hover:-translate-y-1 group-active:scale-90 md:size-14",
-                index > 0 && !phoneSections.has(section.title) && "lg:size-12",
+                index > 0 && !phoneSections.has(section.title) && "md:size-12",
               ]}
             />
             <span
               class:list={[
-                "sr-only lg:not-sr-only lg:text-meta lg:mt-0.5 lg:font-bold",
-                index > 0 && !phoneSections.has(section.title) && "lg:text-muted-foreground lg:font-semibold",
+                "sr-only md:not-sr-only md:text-meta md:mt-0.5 md:font-bold",
+                index > 0 && !phoneSections.has(section.title) && "md:text-muted-foreground md:font-semibold",
               ]}
             >
               {section.title}
