@@ -63,7 +63,9 @@ const Story = story && hasStory ? (await render(story)).Content : null;
 const link = project.link;
 const isRepo = Boolean(link?.href.includes("github.com"));
 // Only work with code to point at is described as source code; the rest is a CreativeWork.
-const isCode = project.category !== "earlier" && Boolean(project.link);
+const isCode =
+  (project.category !== "earlier" || project.status === "oss") &&
+  Boolean(project.link);
 const canonical = new URL(appHref(project), SITE_URL).href;
 const store = project.store;
 const titleId = `app-title-${slug}`;

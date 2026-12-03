@@ -7,7 +7,7 @@ export const pinnedApps = [
   "Screentime Overlay",
   "stylecn",
   "Pickyourtrail",
-  "Google Rust Style Guide",
+  "PlainTube",
   "Sidequest",
 ] as const;
 

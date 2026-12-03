@@ -16,19 +16,19 @@ Founding Engineer at [BrowserOS](https://github.com/browseros-ai) · Chennai, In
 
 <table>
 <tr>
-<td width="33%" valign="top"><img src="https://daniakash.com/apps/browseros.png" width="40" height="40" align="left" alt=""><a href="https://github.com/browseros-ai/BrowserOS"><b>BrowserOS</b></a><br><sub>Open source browser built for AI agents to work in.</sub></td>
-<td width="33%" valign="top"><img src="https://daniakash.com/apps/agent-terminal.svg" width="40" height="40" align="left" alt=""><a href="https://agent-terminal.org/"><b>Agent Terminal</b></a><br><sub>A terminal built for coding agents, with native Claude Code and Codex support.</sub></td>
-<td width="33%" valign="top"><img src="https://daniakash.com/apps/herbie.svg" width="40" height="40" align="left" alt=""><a href="https://github.com/DaniAkash/herbie/tree/main/v2"><b>herbie</b></a> 🟠<br><sub>Open Source alternative to Grokbot, dots and muse.</sub></td>
+<td width="33%" valign="baseline"><img src="daniakash.com/public/apps/browseros.png" width="40" height="40" align="absmiddle" alt=""> <a href="https://github.com/browseros-ai/BrowserOS"><b>BrowserOS</b></a><br><sub>Open source browser built for AI agents to work in.</sub></td>
+<td width="33%" valign="baseline"><img src="daniakash.com/public/apps/agent-terminal.svg" width="40" height="40" align="absmiddle" alt=""> <a href="https://agent-terminal.org/"><b>Agent Terminal</b></a><br><sub>A terminal built for coding agents, with native Claude Code and Codex support.</sub></td>
+<td width="33%" valign="baseline"><img src="daniakash.com/public/apps/herbie.svg" width="40" height="40" align="absmiddle" alt=""> <a href="https://github.com/DaniAkash/herbie/tree/main/v2"><b>herbie</b></a> 🟠<br><sub>Open Source alternative to Grokbot, dots and muse.</sub></td>
 </tr>
 <tr>
-<td valign="top"><img src="https://daniakash.com/apps/aalai.svg" width="40" height="40" align="left" alt=""><a href="https://github.com/DaniAkash/aalai"><b>aalai</b></a> 🟠<br><sub>Local-first AI software factory. Give it issues and it opens reviewed draft pull requests.</sub></td>
-<td valign="top"><img src="https://daniakash.com/apps/screen-time-overlay.svg" width="40" height="40" align="left" alt=""><a href="https://screentimeoverlay.com/"><b>Screen Time Overlay</b></a><br><sub>Fills your screen with water the longer you stay in apps like Instagram and TikTok.</sub></td>
-<td valign="top"><img src="https://daniakash.com/apps/stylecn.png" width="40" height="40" align="left" alt=""><a href="https://daniakash.github.io/stylecn/"><b>stylecn</b></a><br><sub>Brand-themed presets for shadcn/ui based on Apple, Stripe, Linear and more.</sub></td>
+<td valign="baseline"><img src="daniakash.com/public/apps/aalai.svg" width="40" height="40" align="absmiddle" alt=""> <a href="https://github.com/DaniAkash/aalai"><b>aalai</b></a> 🟠<br><sub>Local-first AI software factory. Give it issues and it opens reviewed draft pull requests.</sub></td>
+<td valign="baseline"><img src="https://daniakash.com/apps/screen-time-overlay.svg" width="32" height="32" hspace="4" align="absmiddle" alt=""> <a href="https://screentimeoverlay.com/"><b>Screentime Overlay</b></a><br><sub>Fills your screen with water the longer you stay in apps like Instagram and TikTok.</sub></td>
+<td valign="baseline"><img src="daniakash.com/public/apps/stylecn.png" width="40" height="40" align="absmiddle" alt=""> <a href="https://daniakash.github.io/stylecn/"><b>stylecn</b></a><br><sub>Brand-themed presets for shadcn/ui based on Apple, Stripe, Linear and more.</sub></td>
 </tr>
 <tr>
-<td valign="top"><img src="https://daniakash.com/apps/pickyourtrail.png" width="40" height="40" align="left" alt=""><a href="https://play.google.com/store/apps/details?id=com.pickyourtrail"><b>Pickyourtrail</b></a><br><sub>Solo engineer behind the React Native travel planner app through v1.8.</sub></td>
-<td valign="top"><img src="https://daniakash.com/apps/google-rust-style-guide.svg" width="40" height="40" align="left" alt=""><a href="https://daniakash.github.io/Google-Rust-Style-Guide/"><b>Google Rust Style Guide</b></a><br><sub>Drop-in rustfmt, clippy and cargo-deny configs for Google's Rust style guide.</sub></td>
-<td valign="top"><img src="https://daniakash.com/apps/sidequest.svg" width="40" height="40" align="left" alt=""><a href="https://plansidequest.com/"><b>Sidequest</b></a> 🟠<br><sub>Hobby planner for the fun part of your week.</sub></td>
+<td valign="baseline"><img src="https://daniakash.com/apps/pickyourtrail.png" width="32" height="32" hspace="4" align="absmiddle" alt=""> <a href="https://play.google.com/store/apps/details?id=com.pickyourtrail"><b>Pickyourtrail</b></a><br><sub>Solo engineer behind the React Native travel planner app through v1.8.</sub></td>
+<td valign="baseline"><img src="https://plaintube.app/apple-touch-icon.png" width="32" height="32" hspace="4" align="absmiddle" alt=""> <a href="https://plaintube.app/"><b>PlainTube</b></a><br><sub>YouTube without the algorithms. Android app for the channels you follow, newest videos first. Not affiliated with YouTube.</sub></td>
+<td valign="baseline"><img src="https://daniakash.com/apps/sidequest.svg" width="32" height="32" hspace="4" align="absmiddle" alt=""> <a href="https://plansidequest.com/"><b>Sidequest</b></a> 🟠<br><sub>Hobby planner for the fun part of your week.</sub></td>
 </tr>
 </table>
 
@@ -36,7 +36,7 @@ Founding Engineer at [BrowserOS](https://github.com/browseros-ai) · Chennai, In
 
 **Agent tooling:** [agent-toolkit](https://github.com/DaniAkash/agent-toolkit) · [mac-mcp](https://github.com/DaniAkash/mac-mcp) · [skills](https://github.com/DaniAkash/skills) · [worktree-env-copy](https://github.com/DaniAkash/worktree-env-copy)
 
-**Earlier work:** [React Native Toolkit](https://github.com/react-native-toolkit) · [OSlash](https://oslash.com/) · [Pickyourtrail Travel Guides](https://pickyourtrail.com/tourism) · [JavaScript by Example](https://www.oreilly.com/library/view/javascript-by-example/9781788293969/) (book) · [Learning Git](https://www.guvi.in/courses/it-and-software/git-a-to-z/) (course)
+**Earlier work:** [Google Rust Style Guide](https://daniakash.github.io/Google-Rust-Style-Guide/) · [React Native Toolkit](https://github.com/react-native-toolkit) · [OSlash](https://oslash.com/) · [Pickyourtrail Travel Guides](https://pickyourtrail.com/tourism) · [JavaScript by Example](https://www.oreilly.com/library/view/javascript-by-example/9781788293969/) (book) · [Learning Git](https://www.guvi.in/courses/it-and-software/git-a-to-z/) (course)
 
 ## Recent talks
 

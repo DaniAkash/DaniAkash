@@ -155,7 +155,7 @@ const project = defineCollection({
             label: z.string(),
           })
           .optional(),
-        /** Store listing, shown next to the main link. */
+        /** Store listing or source repo, shown next to the main link. */
         store: z
           .object({
             href: z.string(),

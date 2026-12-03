@@ -113,22 +113,19 @@
     "language": "TypeScript"
   },
   {
-    "name": "Google Rust Style Guide",
-    "description": "Unofficial kit that enforces Google's Rust style guide: drop-in rustfmt, clippy and cargo-deny configs, AGENTS.md for Claude Code, Codex and Cursor, and a human code review guide. Adopt it in 5 minutes.",
-    "status": "oss",
-    "tech": ["Rust", "Style Guide"],
-    "stack": ["rust", "astro"],
-    "link": {
-      "href": "https://daniakash.github.io/Google-Rust-Style-Guide/",
-      "label": "Visit site"
+    "name": "PlainTube",
+    "description": "YouTube without the algorithms. A free, open-source Android app that shows only the channels you follow, sorted into your own folders, newest videos first. No recommendations and no Shorts. Not affiliated with YouTube.",
+    "status": "active",
+    "tech": ["Kotlin", "Android"],
+    "stack": ["kotlin", "jetpack-compose", "android"],
+    "link": { "href": "https://plaintube.app/", "label": "Visit site" },
+    "store": {
+      "href": "https://github.com/DaniAkash/plaintube",
+      "label": "View on GitHub"
     },
     "category": "app",
-    "icon": {
-      "kind": "mark",
-      "src": "/apps/google-rust-style-guide.svg",
-      "tint": "#FFF6EE"
-    },
-    "language": "Rust"
+    "icon": { "kind": "bleed", "src": "/apps/plaintube.svg" },
+    "language": "Kotlin"
   },
   {
     "name": "Sidequest",
@@ -392,6 +389,24 @@
     "name": "Years Shipping",
     "size": "stat",
     "stat": { "number": "10+", "label": "Years Shipping" }
+  },
+  {
+    "name": "Google Rust Style Guide",
+    "description": "Unofficial kit that enforces Google's Rust style guide: drop-in rustfmt, clippy and cargo-deny configs, AGENTS.md for Claude Code, Codex and Cursor, and a human code review guide. Adopt it in 5 minutes.",
+    "status": "oss",
+    "tech": ["Rust", "Style Guide"],
+    "stack": ["rust", "astro"],
+    "link": {
+      "href": "https://daniakash.github.io/Google-Rust-Style-Guide/",
+      "label": "Visit site"
+    },
+    "category": "earlier",
+    "icon": {
+      "kind": "mark",
+      "src": "/apps/google-rust-style-guide.svg",
+      "tint": "#FFF6EE"
+    },
+    "language": "Rust"
   },
   {
     "name": "React Native Toolkit",
