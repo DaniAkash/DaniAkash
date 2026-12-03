@@ -27,7 +27,7 @@ Founding Engineer at [BrowserOS](https://github.com/browseros-ai) · Chennai, In
 </tr>
 <tr>
 <td valign="top"><img src="https://daniakash.com/apps/pickyourtrail.png" width="40" height="40" align="left" alt=""><a href="https://play.google.com/store/apps/details?id=com.pickyourtrail"><b>Pickyourtrail</b></a><br><sub>Solo engineer behind the React Native travel planner app through v1.8.</sub></td>
-<td valign="top"><img src="daniakash.com/public/apps/plaintube.svg" width="40" height="40" align="left" alt=""><a href="https://plaintube.app/"><b>PlainTube</b></a><br><sub>Android app for the YouTube channels you already follow, newest videos first. Not affiliated with YouTube.</sub></td>
+<td valign="top"><img src="daniakash.com/public/apps/plaintube.svg" width="40" height="40" align="left" alt=""><a href="https://plaintube.app/"><b>PlainTube</b></a><br><sub>YouTube without the algorithms. Android app for the channels you follow, newest videos first. Not affiliated with YouTube.</sub></td>
 <td valign="top"><img src="https://daniakash.com/apps/sidequest.svg" width="40" height="40" align="left" alt=""><a href="https://plansidequest.com/"><b>Sidequest</b></a> 🟠<br><sub>Hobby planner for the fun part of your week.</sub></td>
 </tr>
 </table>

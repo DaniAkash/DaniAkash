@@ -114,7 +114,7 @@
   },
   {
     "name": "PlainTube",
-    "description": "Free, open-source Android app for the YouTube channels you already follow. Sort them into your own folders and watch the newest videos first, with no recommendations and no Shorts. Not affiliated with YouTube.",
+    "description": "YouTube without the algorithms. A free, open-source Android app that shows only the channels you follow, sorted into your own folders, newest videos first. No recommendations and no Shorts. Not affiliated with YouTube.",
     "status": "active",
     "tech": ["Kotlin", "Android"],
     "stack": ["kotlin", "jetpack-compose", "android"],
