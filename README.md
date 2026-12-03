@@ -22,7 +22,7 @@ Founding Engineer at [BrowserOS](https://github.com/browseros-ai) · Chennai, In
 </tr>
 <tr>
 <td valign="baseline"><img src="daniakash.com/public/apps/aalai.svg" width="40" height="40" align="absmiddle" alt=""> <a href="https://github.com/DaniAkash/aalai"><b>aalai</b></a> 🟠<br><sub>Local-first AI software factory. Give it issues and it opens reviewed draft pull requests.</sub></td>
-<td valign="baseline"><img src="https://daniakash.com/apps/screen-time-overlay.svg" width="32" height="32" hspace="4" align="absmiddle" alt=""> <a href="https://screentimeoverlay.com/"><b>Screen Time Overlay</b></a><br><sub>Fills your screen with water the longer you stay in apps like Instagram and TikTok.</sub></td>
+<td valign="baseline"><img src="https://daniakash.com/apps/screen-time-overlay.svg" width="32" height="32" hspace="4" align="absmiddle" alt=""> <a href="https://screentimeoverlay.com/"><b>Screentime Overlay</b></a><br><sub>Fills your screen with water the longer you stay in apps like Instagram and TikTok.</sub></td>
 <td valign="baseline"><img src="daniakash.com/public/apps/stylecn.png" width="40" height="40" align="absmiddle" alt=""> <a href="https://daniakash.github.io/stylecn/"><b>stylecn</b></a><br><sub>Brand-themed presets for shadcn/ui based on Apple, Stripe, Linear and more.</sub></td>
 </tr>
 <tr>
