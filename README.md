@@ -27,7 +27,7 @@ Founding Engineer at [BrowserOS](https://github.com/browseros-ai) · Chennai, In
 </tr>
 <tr>
 <td valign="top"><img src="https://daniakash.com/apps/pickyourtrail.png" width="40" height="40" align="left" alt=""><a href="https://play.google.com/store/apps/details?id=com.pickyourtrail"><b>Pickyourtrail</b></a><br><sub>Solo engineer behind the React Native travel planner app through v1.8.</sub></td>
-<td valign="top"><img src="https://daniakash.com/apps/google-rust-style-guide.svg" width="40" height="40" align="left" alt=""><a href="https://daniakash.github.io/Google-Rust-Style-Guide/"><b>Google Rust Style Guide</b></a><br><sub>Drop-in rustfmt, clippy and cargo-deny configs for Google's Rust style guide.</sub></td>
+<td valign="top"><img src="https://daniakash.com/apps/plaintube.svg" width="40" height="40" align="left" alt=""><a href="https://plaintube.app/"><b>PlainTube</b></a><br><sub>Android app for the YouTube channels you already follow, newest videos first. Not affiliated with YouTube.</sub></td>
 <td valign="top"><img src="https://daniakash.com/apps/sidequest.svg" width="40" height="40" align="left" alt=""><a href="https://plansidequest.com/"><b>Sidequest</b></a> 🟠<br><sub>Hobby planner for the fun part of your week.</sub></td>
 </tr>
 </table>
@@ -36,7 +36,7 @@ Founding Engineer at [BrowserOS](https://github.com/browseros-ai) · Chennai, In
 
 **Agent tooling:** [agent-toolkit](https://github.com/DaniAkash/agent-toolkit) · [mac-mcp](https://github.com/DaniAkash/mac-mcp) · [skills](https://github.com/DaniAkash/skills) · [worktree-env-copy](https://github.com/DaniAkash/worktree-env-copy)
 
-**Earlier work:** [React Native Toolkit](https://github.com/react-native-toolkit) · [OSlash](https://oslash.com/) · [Pickyourtrail Travel Guides](https://pickyourtrail.com/tourism) · [JavaScript by Example](https://www.oreilly.com/library/view/javascript-by-example/9781788293969/) (book) · [Learning Git](https://www.guvi.in/courses/it-and-software/git-a-to-z/) (course)
+**Earlier work:** [Google Rust Style Guide](https://daniakash.github.io/Google-Rust-Style-Guide/) · [React Native Toolkit](https://github.com/react-native-toolkit) · [OSlash](https://oslash.com/) · [Pickyourtrail Travel Guides](https://pickyourtrail.com/tourism) · [JavaScript by Example](https://www.oreilly.com/library/view/javascript-by-example/9781788293969/) (book) · [Learning Git](https://www.guvi.in/courses/it-and-software/git-a-to-z/) (course)
 
 ## Recent talks
 
