@@ -1,5 +1,6 @@
 /**
- * Renders /resume/ from a running dev or preview server into public/dani-akash-resume.pdf.
+ * Renders /resume/ from a running dev or preview server into public/dani-akash-resume.pdf,
+ * then stamps it with the hash of resume.json so the build can tell when the PDF is stale.
  *
  * Usage: start `pnpm dev` (or `pnpm preview`), then `pnpm resume:pdf`.
  * Env: RESUME_URL (default http://localhost:4321/resume/), SITE_ORIGIN (default
@@ -17,12 +18,21 @@ import {
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { fileURLToPath } from "node:url";
+import { resumeHash, stampFile } from "./resume-pdf-stamp.mjs";
 
 const url = process.env.RESUME_URL ?? "http://localhost:4321/resume/";
 const siteOrigin = process.env.SITE_ORIGIN ?? "https://daniakash.com";
 const out = fileURLToPath(
   new URL("../public/dani-akash-resume.pdf", import.meta.url),
 );
+// Fail before rendering: an unreachable server would otherwise print Chrome's error page.
+const probe = await fetch(url).catch(() => undefined);
+if (!probe?.ok) {
+  throw new Error(
+    `Could not load ${url}. Start \`pnpm dev\` or \`pnpm preview\` first.`,
+  );
+}
+
 const chromePaths = [
   process.env.CHROME_PATH,
   "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome",
@@ -141,4 +151,5 @@ execFileSync("exiftool", [
   "-Creator=daniakash.com",
   out,
 ]);
+writeFileSync(stampFile, `${resumeHash()}\n`);
 log(`Wrote ${out}`);
