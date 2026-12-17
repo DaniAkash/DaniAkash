@@ -65,10 +65,10 @@ const sectionHeading =
 
       <section aria-labelledby="skills-heading" class="mt-10 print:mt-3">
         <h2 id="skills-heading" class={sectionHeading}>Skills</h2>
-        <dl class="grid grid-cols-1 gap-x-8 gap-y-3 sm:grid-cols-2 print:block">
+        <dl class="flex flex-col gap-3 print:block">
           {
             skills.map((skill) => (
-              <div class="print:text-label print:mb-0.5">
+              <div class="sm:grid sm:grid-cols-[13rem_1fr] sm:gap-x-6 print:mb-0.5 print:block print:text-label">
                 <dt class="text-label font-bold print:inline">
                   {skill.label}
                   <span class="hidden print:inline">{": "}</span>
