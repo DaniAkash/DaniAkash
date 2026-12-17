@@ -12,6 +12,7 @@ import {
   pinnedApps,
 } from "../constants/folders";
 import { appHref } from "../utils/slugify";
+import { splitResumeJob } from "../utils/splitResumeJob";
 
 interface Props {
   /** Rendered behind an app dialog: the name is not the page heading there. */
@@ -31,7 +32,9 @@ const posts = (await getCollection("blog"))
 const latestPosts = posts.slice(0, 4);
 const morePosts = posts.slice(4);
 
-const experience = (await getCollection("career"))[0]?.data?.items ?? [];
+const experience = ((await getCollection("resume"))[0]?.data.jobs ?? []).map(
+  splitResumeJob,
+);
 const socialData = (await getCollection("social"))[0]?.data;
 
 const projects = (await getCollection("project"))[0]?.data.items ?? [];
@@ -520,14 +523,18 @@ const isExternal = (href: string) => href.startsWith("http");
         {
           experience.map((job) => (
             <li class="border-border flex items-center gap-3 border-t py-2 first:border-t-0">
-              <img
-                src={assetUrl(job.logo)}
-                alt=""
-                width="32"
-                height="32"
-                loading="lazy"
-                class="bg-muted size-8 shrink-0 rounded-[22.5%] object-contain p-1"
-              />
+              {job.logo ? (
+                <img
+                  src={assetUrl(job.logo)}
+                  alt=""
+                  width="32"
+                  height="32"
+                  loading="lazy"
+                  class="bg-muted size-8 shrink-0 rounded-[22.5%] object-contain p-1"
+                />
+              ) : (
+                <span aria-hidden="true" class="bg-muted size-8 shrink-0 rounded-[22.5%]" />
+              )}
               <div class="min-w-0 flex-1">
                 <p class="text-body truncate leading-tight font-bold">
                   {job.company}
@@ -537,9 +544,9 @@ const isExternal = (href: string) => href.startsWith("http");
                 </p>
               </div>
               <span class="text-muted-foreground text-meta shrink-0 text-right font-semibold">
-                {job.startDate}
+                {job.start}
                 <br />
-                {job.endDate}
+                {job.end}
               </span>
             </li>
           ))
