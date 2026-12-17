@@ -12,7 +12,6 @@ import {
   pinnedApps,
 } from "../constants/folders";
 import { appHref } from "../utils/slugify";
-import { splitResumeJob } from "../utils/splitResumeJob";
 
 interface Props {
   /** Rendered behind an app dialog: the name is not the page heading there. */
@@ -32,9 +31,7 @@ const posts = (await getCollection("blog"))
 const latestPosts = posts.slice(0, 4);
 const morePosts = posts.slice(4);
 
-const experience = ((await getCollection("resume"))[0]?.data.jobs ?? []).map(
-  splitResumeJob,
-);
+const experience = (await getCollection("resume"))[0]?.data.jobs ?? [];
 const socialData = (await getCollection("social"))[0]?.data;
 
 const projects = (await getCollection("project"))[0]?.data.items ?? [];

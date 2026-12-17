@@ -249,11 +249,25 @@ const resume = defineCollection({
     ),
     jobs: z.array(
       z.object({
-        title: z.string(),
-        duration: z.string(),
+        company: z.string(),
+        role: z.string(),
+        start: z.string(),
+        end: z.string(),
         logo: z.string().optional(),
         description: z.string().optional(),
         contributions: z.array(z.string()),
+      }),
+    ),
+    projects: z.array(
+      z.object({
+        label: z.string(),
+        items: z.array(
+          z.object({
+            name: z.string(),
+            href: z.string().url(),
+            description: z.string(),
+          }),
+        ),
       }),
     ),
     community: z.array(
