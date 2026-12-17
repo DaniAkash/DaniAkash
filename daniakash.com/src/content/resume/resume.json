@@ -24,13 +24,12 @@
       "start": "Nov 2025",
       "end": "Present",
       "logo": "/uses-v4/icon-browseros.png",
-      "description": "Open-source AI browser that gives agents a real browser to work in. Founding engineer on a team of five or fewer, working across every part of the product.",
+      "description": "Open-source AI browser for agents. One of five or fewer engineers, working across the whole product.",
       "contributions": [
-        "<strong>Agent runtime:</strong> Built the runtime that plans and runs agent tasks across web pages inside the browser.",
+        "<strong>Agent runtime and UI:</strong> Built the agent runtime, which plans and runs tasks across web pages, and the agent’s interface in the browser.",
         "<strong>Server and MCP tools:</strong> Built the local server and the browser tools that agents call over MCP.",
         "<strong>Scheduled tasks:</strong> Added scheduled agent runs, filesystem tools and richer page context.",
-        "<strong>Agent UI:</strong> Built the agent’s interface inside the browser.",
-        "<strong>Architecture and releases:</strong> Made core architecture decisions and set up CI and the release pipeline. Merged 480+ pull requests across the public BrowserOS repositories since Dec 2025.",
+        "<strong>Architecture and releases:</strong> Made core architecture decisions and set up CI and the release pipeline.",
         "<strong>Reach:</strong> [BrowserOS users: Dani to confirm]"
       ]
     },
@@ -40,13 +39,13 @@
       "start": "Oct 2023",
       "end": "Nov 2025",
       "logo": "/clarifai.png",
-      "description": "AI platform for building workflows that combine models.",
+      "description": "AI platform for building model workflows.",
       "contributions": [
-        "<strong>AI workflow builder:</strong> Led the build of the drag-and-drop workflow builder in React Flow and shadcn/ui, one of Clarifai’s core features.",
-        "<strong>Clarifai Playground:</strong> Built the Playground, where users try any model on the platform directly.",
+        "<strong>AI workflow builder:</strong> Led the drag-and-drop workflow builder in React Flow and shadcn/ui, one of Clarifai’s core features.",
+        "<strong>Clarifai Playground:</strong> Built the Playground, where users try any model on the platform.",
         "<strong>Node.js SDK:</strong> Created the open-source Clarifai Node.js SDK, typed and tested, with generated API docs.",
-        "<strong>API docs:</strong> Set up Swagger docs for the gRPC APIs through grpc-gateway, with code samples for core SDK calls.",
-        "<strong>Releases:</strong> Automated the release process, including changelog updates, SEO and analytics."
+        "<strong>API docs:</strong> Set up Swagger docs for the gRPC APIs through grpc-gateway.",
+        "<strong>Releases:</strong> Automated releases with changelogs, SEO and analytics."
       ]
     },
     {
@@ -55,10 +54,9 @@
       "start": "Apr 2023",
       "end": "Sep 2023",
       "logo": "/wundergraph.jpeg",
-      "description": "GraphQL and API gateway company.",
       "contributions": [
-        "<strong>Client SDKs:</strong> Built client SDKs for Svelte, Relay, Expo and SWR on top of the WunderGraph gateway.",
-        "<strong>Open Previews:</strong> Helped build Open Previews, an open-source alternative to Vercel’s preview comments."
+        "<strong>Client SDKs:</strong> Built Svelte, Relay, Expo and SWR SDKs for the WunderGraph gateway.",
+        "<strong>Open Previews:</strong> Helped build an open-source alternative to Vercel’s preview comments."
       ]
     },
     {
@@ -67,13 +65,12 @@
       "start": "Dec 2020",
       "end": "Mar 2023",
       "logo": "/oslash.png",
-      "description": "Chrome extension that turns a company’s important links into one-click shortcuts. Titles held: Lead Frontend Engineer, then Engineering Manager.",
+      "description": "Chrome extension for one-click shortcuts to company links. Titles held: Lead Frontend Engineer, then Engineering Manager.",
       "contributions": [
-        "<strong>Chrome extension:</strong> Led the Chrome extension from first version to launch, including its Raycast-style search.",
-        "<strong>Launches:</strong> [OSlash extension users and launch names: Dani to confirm]",
-        "<strong>Team:</strong> Managed a team of 5 to 10 engineers after the v1 launch.",
-        "<strong>Web platform:</strong> Built the dashboard in Next.js, performance-critical micro frontends in Astro, and the design system in Tailwind CSS.",
-        "<strong>GraphQL at the edge:</strong> Designed a serverless GraphQL federation with edge caching, authorization, rate limiting, and error and metrics tracking."
+        "<strong>Chrome extension:</strong> Led the extension from first version to launch, including its Raycast-style search. It grew to 20,000 installs at its peak.",
+        "<strong>Team:</strong> Managed a team of 8 engineers after the v1 launch.",
+        "<strong>Web platform:</strong> Built the Next.js dashboard, Astro micro frontends and the Tailwind design system.",
+        "<strong>GraphQL at the edge:</strong> Designed a serverless GraphQL federation with edge caching, auth, rate limiting and metrics."
       ]
     },
     {
@@ -82,12 +79,11 @@
       "start": "Oct 2017",
       "end": "Dec 2020",
       "logo": "/pickyourtrail.jpeg",
-      "description": "Travel-planning company.",
       "contributions": [
         "<strong>Mobile app:</strong> Built the iOS and Android app in React Native as its only engineer through v1.8. It reached 100,000+ downloads and a 5-star Google Play rating.",
         "<strong>Travel guides:</strong> Built a server-rendered React framework for SEO-friendly travel guides.",
-        "<strong>TypeScript:</strong> Led the move of the web app to TypeScript.",
-        "<strong>Open source:</strong> Open-sourced the app’s modules as React Native Toolkit libraries."
+        "<strong>TypeScript:</strong> Led the web app’s move to TypeScript.",
+        "<strong>Open source:</strong> Released the app’s modules as React Native Toolkit libraries."
       ]
     },
     {
@@ -118,27 +114,17 @@
         {
           "name": "aalai",
           "href": "https://github.com/DaniAkash/aalai",
-          "description": "Local-first AI software factory that turns issues into reviewed draft pull requests (Tauri, Rust, TypeScript)."
+          "description": "Local-first AI software factory that turns issues into reviewed draft pull requests (Tauri, Rust)."
         },
         {
           "name": "Agent Terminal",
           "href": "https://agent-terminal.org/",
-          "description": "Terminal for coding agents with project workspaces, live process metrics and built-in Claude Code and Codex support (Tauri, Rust)."
+          "description": "Terminal for coding agents with workspaces, process metrics and Claude Code and Codex support (Tauri)."
         },
         {
           "name": "agent-toolkit",
           "href": "https://github.com/DaniAkash/agent-toolkit",
           "description": "Vercel AI SDK adapters, sandbox providers, and MCP and ACP utilities for coding agents."
-        },
-        {
-          "name": "mac-mcp",
-          "href": "https://github.com/DaniAkash/mac-mcp",
-          "description": "Read-only MCP server for macOS apps, including Mail, Notes, Calendar and Messages."
-        },
-        {
-          "name": "skills",
-          "href": "https://github.com/DaniAkash/skills",
-          "description": "Instructions that coding agents load to use their tools correctly."
         }
       ]
     },
@@ -148,22 +134,17 @@
         {
           "name": "PlainTube",
           "href": "https://plaintube.app/",
-          "description": "YouTube without the algorithms. Open-source Android app for the channels you follow (Kotlin, Jetpack Compose). Not affiliated with YouTube."
+          "description": "YouTube without the algorithms, for Android (Kotlin, Jetpack Compose). Not affiliated with YouTube."
         },
         {
           "name": "Sidequest",
           "href": "https://plansidequest.com/",
-          "description": "Hobby planner for iOS and Android that gives each show, game or book its own time in your week (Swift, Kotlin). In beta."
+          "description": "iOS and Android hobby planner that gives each show, game or book time in your week (Swift, Kotlin). In beta."
         },
         {
           "name": "Screentime Overlay",
           "href": "https://screentimeoverlay.com/",
-          "description": "Android app that fills the screen with water the longer you stay in apps like Instagram and TikTok (Kotlin)."
-        },
-        {
-          "name": "herbie",
-          "href": "https://github.com/DaniAkash/herbie",
-          "description": "Open-source AI assistant that lives in the menu bar (Tauri). In progress."
+          "description": "Android app that fills the screen with water the longer you stay in social apps (Kotlin)."
         }
       ]
     },
@@ -179,16 +160,6 @@
           "name": "rex-state",
           "href": "https://github.com/DaniAkash/rex-state",
           "description": "Turns React hooks into state shared between components."
-        },
-        {
-          "name": "stylecn",
-          "href": "https://daniakash.github.io/stylecn/",
-          "description": "14 brand-themed presets for shadcn/ui, including Apple, Stripe and Linear."
-        },
-        {
-          "name": "React Native Toolkit",
-          "href": "https://github.com/react-native-toolkit",
-          "description": "React Native libraries open-sourced from the Pickyourtrail app. Archived."
         }
       ]
     }
@@ -196,7 +167,7 @@
   "community": [
     {
       "title": "Speaker",
-      "description": "29 talks at conferences and meetups since 2017, including React Nexus. Recent talks cover AI factories, agent-native apps and building an AI agent. All talks are on <a href=\"/speaking/\" class=\"text-primary hover:underline\">the speaking page</a>."
+      "description": "29 talks at conferences and meetups since 2017, including React Nexus. Recent talks cover AI agents and AI factories."
     },
     {
       "title": "Author, JavaScript by Example (Packt, 2017)",
@@ -204,16 +175,16 @@
     },
     {
       "title": "React Native documentation",
-      "description": "Wrote the Animated and PanResponder sections in the rewrite of the <a href=\"https://github.com/facebook/react-native-website/issues/1579\" target=\"_blank\" rel=\"noopener\" class=\"text-primary hover:underline\">official React Native docs</a>."
+      "description": "Wrote the Animated and PanResponder sections of the <a href=\"https://github.com/facebook/react-native-website/issues/1579\" target=\"_blank\" rel=\"noopener\" class=\"text-primary hover:underline\">official React Native docs</a>."
     },
     {
       "title": "Mentor, GUVI (2019 to 2020)",
-      "description": "Mentored full-stack learners in Node.js, Express, React and MySQL, alongside the Pickyourtrail role."
+      "description": "Mentored full-stack learners in Node.js, React and MySQL, alongside Pickyourtrail."
     }
   ],
   "education": {
     "school": "Jeppiaar Engineering College",
     "degree": "BE, Computer Science and Engineering, 2012 to 2016, Chennai",
-    "description": "Built event websites and organised contests and symposiums with the IEEE student council and the Computer Society of India student team."
+    "description": "Built event websites and ran contests and symposiums with the IEEE student council and the Computer Society of India team."
   }
 }
