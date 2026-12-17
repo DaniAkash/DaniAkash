@@ -14,29 +14,6 @@ const readJson = async <T>(path: string): Promise<T> => {
   return JSON.parse(file) as T;
 };
 
-const career = defineCollection({
-  loader: async () => [
-    {
-      id: "experience",
-      items: await readJson("./content/career/experience.json"),
-    },
-  ],
-  schema: z.object({
-    items: z.array(
-      z.object({
-        company: z.string(),
-        role: z.string(),
-        employmentType: z.string(),
-        startDate: z.string(),
-        endDate: z.string(),
-        location: z.string(),
-        description: z.string(),
-        logo: z.string(),
-      }),
-    ),
-  }),
-});
-
 const blog = defineCollection({
   loader: glob({ pattern: "**/*.{md,mdx}", base: "./src/content/blog" }),
   schema: z.object({
@@ -274,6 +251,7 @@ const resume = defineCollection({
       z.object({
         title: z.string(),
         duration: z.string(),
+        logo: z.string().optional(),
         description: z.string().optional(),
         contributions: z.array(z.string()),
       }),
@@ -317,7 +295,6 @@ const destinations = defineCollection({
 });
 
 export const collections = {
-  career,
   blog,
   speaking,
   about,

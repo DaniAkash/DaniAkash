@@ -4,6 +4,7 @@ import AppSheet from "../components/AppSheet.astro";
 import Icon from "../components/Icon.astro";
 import { SITE_URL } from "../constants/seo";
 import MainLayout from "../layouts/MainLayout.astro";
+import { splitResumeJob } from "../utils/splitResumeJob";
 
 const resumeData = (await getCollection("resume"))[0]!.data;
 const { tagline, about, skills, jobs, community, education } = resumeData;
@@ -12,10 +13,7 @@ const social = (await getCollection("social"))[0]?.data;
 // The printed resume (and the PDF made from it) is shaped for applicant tracking systems: one
 // column, standard section names, plain-text contact details and plain hyphens in dates.
 const plain = (text: string) => text.replace(/\s*\u2014\s*/g, " - ");
-const roles = jobs.map((job) => {
-  const [company, role] = job.title.split(/\s*\u2014\s*/);
-  return { ...job, company, role: role ?? company };
-});
+const roles = jobs.map(splitResumeJob);
 
 const sectionHeading =
   "font-display text-title border-border mb-4 border-b pb-3 font-extrabold tracking-[-0.02em] print:mb-2 print:pb-1 print:text-lede print:break-after-avoid";

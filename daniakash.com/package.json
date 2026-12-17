@@ -7,7 +7,7 @@
   "scripts": {
     "dev": "astro dev",
     "start": "astro dev",
-    "build": "astro check && astro build",
+    "build": "node scripts/check-resume-pdf.mjs && astro check && astro build",
     "preview": "astro preview",
     "astro": "astro",
     "typecheck": "astro check",
@@ -15,7 +15,8 @@
     "lint:fix": "biome check --fix .",
     "format": "biome format --write .",
     "clawpatch": "clawpatch --root ./",
-    "resume:pdf": "node scripts/resume-pdf.mjs"
+    "resume:pdf": "node scripts/resume-pdf.mjs",
+    "resume:check": "node scripts/check-resume-pdf.mjs"
   },
   "dependencies": {
     "@astrojs/check": "^0.9.12",

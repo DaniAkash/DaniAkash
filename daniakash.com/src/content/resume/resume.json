@@ -42,6 +42,7 @@
     {
       "title": "BrowserOS (YC S24) — Founding Engineer",
       "duration": "Nov 2025 — Present",
+      "logo": "/uses-v4/icon-browseros.png",
       "description": "Open-source agentic browser built for the age of AI.",
       "contributions": [
         "<strong>Agentic Layer:</strong> Architecting the agentic layer of BrowserOS — the core infrastructure that turns the browser into an autonomous workplace.",
@@ -52,6 +53,7 @@
     {
       "title": "Clarifai — Senior Frontend Engineer",
       "duration": "Oct 2023 — Nov 2025",
+      "logo": "/clarifai.png",
       "description": "AI platform that helps users build complex AI workflows by combining various models.",
       "contributions": [
         "<strong>Clarifai Node.js SDK:</strong> Created a fully tested, typesafe SDK for integrating Clarifai into Node.js backends with auto-generated API documentation.",
@@ -63,6 +65,7 @@
     {
       "title": "Wundergraph — Senior Software Engineer",
       "duration": "Apr 2023 — Sep 2023",
+      "logo": "/wundergraph.jpeg",
       "description": "GraphQL gateway for managing federated GraphQL, positioned as an alternative to Apollo Federation.",
       "contributions": [
         "<strong>Client SDKs:</strong> Created client SDKs for Svelte, Relay, and Expo — well-documented, tested, and widely adopted by customers.",
@@ -73,6 +76,7 @@
     {
       "title": "OSlash — Lead Frontend Engineer",
       "duration": "Dec 2020 — Mar 2023",
+      "logo": "/oslash.png",
       "description": "Started as founding lead engineer for the Chrome extension, promoted to Engineering Manager after successful v1 delivery.",
       "contributions": [
         "<strong>Chrome Extension:</strong> Led development of OSlash's Chrome extension from inception to launch.",
@@ -84,6 +88,7 @@
     {
       "title": "Pickyourtrail — Software Engineer",
       "duration": "Oct 2017 — Dec 2020",
+      "logo": "/pickyourtrail.jpeg",
       "description": "Digital travel assistant. Key role in building the mobile app and advancing the tech stack.",
       "contributions": [
         "<strong>Mobile App:</strong> Built the Pickyourtrail app for Android & iOS using React Native — 5-star rating on Google Play, 100k+ downloads.",
@@ -94,6 +99,7 @@
     {
       "title": "Redblacktree — Software Engineer",
       "duration": "Nov 2016 — Oct 2017",
+      "logo": "/redblacktree.jpeg",
       "contributions": [
         "<strong>Cross-Platform Apps:</strong> Developed two cross-platform mobile apps using React Native with full offline functionality.",
         "<strong>Windows App:</strong> Built a Windows app for UWP, published on the Windows Store, using a custom React.js-based framework.",
@@ -103,6 +109,7 @@
     {
       "title": "doodleblue — Web Developer",
       "duration": "Feb 2016 — Nov 2016",
+      "logo": "/doodleblue-square.png",
       "contributions": [
         "<strong>Full-Stack:</strong> Led the development of full-stack applications using Laravel and built APIs for web and mobile apps.",
         "<strong>Team Leadership:</strong> Promoted to team lead for a company-wide initiative to adopt React.js, React Native, Laravel, and Node.js."

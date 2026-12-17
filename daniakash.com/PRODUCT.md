@@ -20,7 +20,7 @@ An AI engineer who builds agent infrastructure (BrowserOS, skills) with a long o
 
 ## Operating Context
 
-Static Astro 7 site, deployed to daniakash.com. Content lives in `src/content/` as MDX (blog, about, now) and JSON (projects, speaking, career, resume, uses, social, destinations). Newsletter issues are pulled at build time from the Buttondown RSS feed. Images are served from `https://assets.daniakash.com`.
+Static Astro 7 site, deployed to daniakash.com. Content lives in `src/content/` as MDX (blog, about, now) and JSON (projects, speaking, resume, uses, social, destinations). Newsletter issues are pulled at build time from the Buttondown RSS feed. Images are served from `https://assets.daniakash.com`.
 
 ## Capabilities and Constraints
 
@@ -43,7 +43,7 @@ Static Astro 7 site, deployed to daniakash.com. Content lives in `src/content/` 
 - 16 blog posts (`src/content/blog/`), ~10 newsletter issues (Buttondown RSS).
 - 29 talks across 2017 to 2026 (`src/content/speaking/events.json`) with thumbnails and videos.
 - Project stats in `src/content/project/projects.json` (473+ GitHub stars, 166 public repos, 10+ libraries, 7+ years shipping).
-- Career history with company logos (`src/content/career/experience.json`), resume data, uses inventory with hardware images, destinations data with images.
+- Job history with company logos in `src/content/resume/resume.json`, the one source for both `/resume/` and the home Work card. The downloadable PDF is made from it with `pnpm resume:pdf`, and the build fails when the PDF is older than `resume.json`. Also uses inventory with hardware images, destinations data with images.
 - No testimonials or press quotes exist; do not invent any.
 
 ## Product Principles
