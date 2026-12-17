@@ -30,7 +30,7 @@
         "<strong>Server and MCP tools:</strong> Built the local server and the browser tools that agents call over MCP.",
         "<strong>Scheduled tasks:</strong> Added scheduled agent runs, filesystem tools and richer page context.",
         "<strong>Architecture and releases:</strong> Made core architecture decisions and set up CI and the release pipeline.",
-        "<strong>Reach:</strong> [BrowserOS users: Dani to confirm]"
+        "<strong>Reach:</strong> 12,000+ monthly active installs. Weekly active installs grew from 320 to 7,000+ in under five months."
       ]
     },
     {
